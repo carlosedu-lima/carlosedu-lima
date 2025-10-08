@@ -4,12 +4,12 @@
 💻 Focused on **Back-End Development** and passionate about learning new technologies  
 🚀 Constantly improving my skills in clean code, software architecture, and teamwork  
 
-## 🧠 What I'm learning
-- Java & Python  
+## 🧩 Tech Stack & Learning Path
+- Java, Python & C++  
 - Databases (MySQL, PostgreSQL)  
 - Git & GitHub  
 - HTML, CSS & JavaScript  
-- REST APIs and basic web development concepts  
+- REST APIs and back-end architecture concepts  
 
 ## 💡 Goals
 - Build practical back-end projects that solve real problems  
@@ -19,6 +19,7 @@
 ## ⚙️ Tools & Technologies
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -30,4 +31,4 @@
 
 ---
 
-⭐ _“Clean code always looks like it was written by someone who cares.” – Robert C. Martin_
+⭐ _“Consistency beats intensity — small progress every day builds great developers.”_
