@@ -1,57 +1,34 @@
+# 👋 Hi, I'm Carlos Eduardo!
 
+🎓 I'm studying **Computer Science at the University of Brasília (UnB)**  
+💻 Focused on **Back-End Development** and passionate about learning new technologies  
+🚀 Constantly improving my skills in clean code, software architecture, and teamwork  
 
-<img src="https://i.imgur.com/dt1D6Vu.gif" width="100%" alt="banner">
+## 🧩 Tech Stack & Learning Path
+- Java, Python & C++  
+- Databases (MySQL, PostgreSQL)  
+- Git & GitHub  
+- HTML, CSS & JavaScript  
+- REST APIs and back-end architecture concepts  
 
-# 👋 Olá, eu sou **Carlos Eduardo**
+## 💡 Goals
+- Build practical back-end projects that solve real problems  
+- Contribute to open-source projects  
+- Keep improving my technical and communication skills  
 
-🎓 Estudante de **Ciência da Computação na Universidade de Brasília (UnB)**  
-💻 Focado em **Desenvolvimento Back-End**  
-🚀 Apaixonado por **tecnologia, aprendizado contínuo e código limpo**
+## ⚙️ Tools & Technologies
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
-
-## 🧠 Sobre mim
-
-- 🌱 Atualmente estudando **Java, Python, PHP e Banco de Dados**  
-- 🔧 Experiência com **HTML, CSS, JavaScript e MySQL**  
-- 💡 Interesso-me por **automação, sistemas web e boas práticas de desenvolvimento**  
-- 🎯 Busco oportunidades para aplicar meus conhecimentos e crescer na área de software
-
----
-
-## ⚙️ Tecnologias e Ferramentas
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,php,html,css,javascript,mysql,git,github,vscode,linux" />
-</p>
-
----
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CarlosEduardo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosEduardo&layout=compact&langs_count=7&theme=tokyonight"/>
-</p>
+## 📫 How to reach me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/carlosedu-lima)
+[![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ms3009420@gmail.com)
 
 ---
 
-## 🌐 Conecte-se comigo
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/CarlosEduardo" target="_blank">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://wa.me/5561999999999" target="_blank">
-    <img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
-</p>
-
----
-
-## ✨ Frase que me define
-> 💡 *“A tecnologia move o mundo. Estou aqui para fazer parte dessa evolução.”* 🚀
-
+⭐ _“Consistency beats intensity — small progress every day builds great developers.”_
