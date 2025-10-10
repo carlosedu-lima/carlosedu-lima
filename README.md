@@ -28,13 +28,14 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 🧠 Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=carlosedu-lima&layout=compact&theme=radical&langs_count=100)
-
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=carlosedu-lima&theme=radical)
 
 
 ## 📫 How to reach me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/carlosedu-lima)
 [![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ms3009420@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5561995154031?text=Ol%C3%A1%2C%20gostei%20do%20seu%20trabalho%20e%20queria%20conversar%21)
+
 
 ---
 
