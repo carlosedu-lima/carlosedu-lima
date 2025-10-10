@@ -28,7 +28,8 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 🧠 Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=carlosedu-lima&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=carlosedu-lima&layout=compact&theme=radical&langs_count=100)
+
 
 
 ## 📫 How to reach me
